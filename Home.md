@@ -7,13 +7,13 @@ Triplet Extraction
 ![](https://github.com/Nithin46/KDM_ICP8/blob/main/Documents/3.png)
 ![](https://github.com/Nithin46/KDM_ICP8/blob/main/Documents/4.png)
 
-Predicates:
+_**Predicates:**_ Relation between instances.
+   Build, Written, hasTrainingData, hasImperative, hasFunctional
 
-Subjects:
+_**Subjects:**_ LearningAlgorithms, Classes, MachineLearning, ArtificialIntelligence, Functions, Methods, Datatypes
 
-Objects: 
+_**Objects:**_ Model, Integer, Char, Float 
 
 The final Ontology diagram is mentioned below:
 
 ![](https://github.com/Nithin46/KDM_ICP8/blob/main/Documents/5.png)
-
